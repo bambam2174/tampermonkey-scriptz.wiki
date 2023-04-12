@@ -10,6 +10,8 @@ But because I'm a forgetful person whose feelings to support certain YouTubers a
 that they force me to look the clips up in my history and click the like button
 I came up with this script that automatically likes every video of those channels I added to a certain list by pressing Alt-L.
 
+[GoTo Page](YouTube-Like)
+
 ## Click 2 Remove 
 Sometimes I save certain articles as an PDF by with the browser's print function.
 Previously I always opened the Developer Tools to remove ads or other HTML elements
