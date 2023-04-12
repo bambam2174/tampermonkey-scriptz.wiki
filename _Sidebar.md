@@ -6,6 +6,8 @@ and to figure out how to use it.
 * [Home](./)
 * [YouTube-Like](YouTube-Like)
 * [Click 2 Remove](Click-2-Remove)
+* [Code](../)
+* [bambam2174](https://bambam2174.github.io)
 
 1. aaa
 2. bbb
