@@ -5,7 +5,7 @@ and to figure out how to use it.
 
 * [Home](./)
 * [YouTube-Like](YouTube-Like)
-* * [Install](https://github.com/bambam2174/tampermonkey-scriptz/raw/main/YouTube-Like.user.js)
+  * [Install](https://github.com/bambam2174/tampermonkey-scriptz/raw/main/YouTube-Like.user.js)
 * [Click 2 Remove](Click-2-Remove)
 * [Code](../)
 * [bambam2174](https://bambam2174.github.io)
